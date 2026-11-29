@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What is a glioblastoma?",
+    "ground_truth": "A glioblastoma (also called a grade IV astrocytoma) is a type of rapidly growing brain tumor that commonly contains a mix of cell types."
+  },
+  {
+    "question": "What are the most common symptoms caused by increased pressure in the brain from glioblastomas?",
+    "ground_truth": "The most common symptoms include headache, nausea, vomiting, and drowsiness."
+  },
+  {
+    "question": "Why are glioblastomas difficult to remove completely?",
+    "ground_truth": "They are difficult to remove completely because they can grow rapidly and have no clear edges. Their location near the motor area or language center can also limit removal."
+  },
+  {
+    "question": "What are some physical and neurological issues that can arise?",
+    "ground_truth": "Potential issues include muscle weakness, diminished coordination, seizures, hearing and vision problems, and damage to internal organs or other body systems."
+  },
+  {
+    "question": "Can glioblastoma patients develop hormonal problems?",
+    "ground_truth": "Yes, they can develop hormonal problems such as diabetes, infertility, slowed growth, hypo- or hyperthyroidism, and early or late puberty."
+  },
+  {
+    "question": "What learning and behavioral issues might patients experience?",
+    "ground_truth": "Patients may experience problems with memory, attention, comprehension, and information processing, as well as behavioral changes and emotional issues."
+  },
+  {
+    "question": "Is major depression a potential issue for patients?",
+    "ground_truth": "Yes, some patients may experience major depression, which is characterized by persistent depressed feelings, irritability, loss of enjoyment, appetite loss, and sleep disturbances."
+  },
+  {
+    "question": "What types of cell types do glioblastomas contain?",
+    "ground_truth": "Glioblastomas commonly contain a mix of different cell types."
+  },
+  {
+    "question": "Besides pressure-related symptoms, what other symptoms depend on the tumor's location?",
+    "ground_truth": "Depending on the location, patients can experience visual changes, seizures, memory or language impairment, or sensory impairment and weakness on one side of the body."
+  },
+  {
+    "question": "Are glioblastomas considered a type of astrocytoma?",
+    "ground_truth": "Yes, a glioblastoma is also referred to as a grade IV astrocytoma."
+  }
+]

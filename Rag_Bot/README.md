@@ -39,7 +39,7 @@ LangGraph
   |
   +----> Query Processing
   |
-  +----> Vector Search (Qdrant)
+  +----> Vector Search (chromadb)
   |          |
   |          v
   |     Local Embeddings
@@ -108,7 +108,7 @@ The application uses a few additional services to make the system easier to scal
           +-----------------+----------------+
           |                 |                |
           v                 v                v
-       Qdrant            Redis           Groq API
+       Chromadb            Redis           Ollama API
      Vector Search    Cache / Session       LLM
           |
           v
@@ -118,12 +118,12 @@ The application uses a few additional services to make the system easier to scal
 
           FastAPI
              |
-      +------+-------+-------------+
-      |              |             |
-      v              v             v
-   Kafka         PostgreSQL     Evaluation
-   Events        Persistence      RAGAS
-                                BERTScore
+      +------+-------+
+      |              |             
+      v              v             
+      PostgreSQL    Evaluation
+                    RAGAS
+                    BERTScore
 
 
 Redis
@@ -185,9 +185,7 @@ The application is containerized using Docker and Docker Compose.
 The development environment can run the main services together:
 React
 FastAPI
-Qdrant
-Redis
-Kafka
+Chromadb
 PostgreSQL
 
 

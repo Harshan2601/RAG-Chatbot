@@ -125,4 +125,11 @@ def ingest_document(document_id: str):
 
     document["status"] = "ingested"
 
-    
+    # Later connect this part:
+    # 1. load PDF using PyMuPDF or PyPDFLoader
+    # 2. split into chunks
+    # 3. generate embeddings
+    # 4. store chunks in Qdrant
+
+    return ingestion_jobs[job_id]
+

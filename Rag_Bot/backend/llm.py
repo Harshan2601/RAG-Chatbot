@@ -4,11 +4,15 @@ from langchain_ollama import ChatOllama
 
 load_dotenv()
 
-def get_llm():
 
+def get_llm():
+    """
+    Returns a ChatOllama LLM instance.
+    - If OLLAMA_API_KEY is set in .env → connects to Ollama Cloud (remote).
+    - Otherwise → connects to local Ollama instance.
+    """
     api_key = os.getenv("OLLAMA_API_KEY")
 
-    # If OLLAMA_API_KEY is present, we run using Ollama Cloud (Remote Host)
     if api_key:
         llm = ChatOllama(
             model="gemma4:31b",
@@ -21,11 +25,9 @@ def get_llm():
             }
         )
     else:
-        # Fallback to local Ollama instance
         llm = ChatOllama(
             model="gemma4:31b",
             temperature=0
         )
 
     return llm
-
